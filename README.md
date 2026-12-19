@@ -105,7 +105,7 @@ flowchart LR
 
 1. **Clone este repositório:**
    ```bash
-   git clone [https://github.com/AliceSilva2012/analisador-texto.git](https://github.com/AliceSilva2012/analisador-texto.git)
+   git clone https://github.com/AliceSilva2012/analisador-texto.git
    ```
 
 2. **Acesse a pasta do projeto:**
