@@ -1,0 +1,3 @@
+Aprender uma nova linguagem fica mais facil
+quando conectamos com o que ja sabemos de JavaScript.
+Python e Node juntos em um mini projeto simples!

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Analisador de Texto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Analisador de Texto</h1>
+
+    <textarea id="campo-texto" rows="6" placeholder="Cole ou digite seu texto aqui..."></textarea>
+    <button id="btn-analisar">Analisar Texto</button>
+
+    <div class="cards" id="resultado">
+      <div class="card"><span>Linhas</span><strong id="linhas">-</strong></div>
+      <div class="card"><span>Palavras</span><strong id="palavras">-</strong></div>
+      <div class="card"><span>Caracteres</span><strong id="caracteres">-</strong></div>
+      <div class="card"><span>Palavra mais longa</span><strong id="mais-longa">-</strong></div>
+    </div>
+
+    <div class="frequencia">
+      <h2>Frequência de palavras</h2>
+      <ul id="lista-frequencia"></ul>
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById("btn-analisar");
+    const campoTexto = document.getElementById("campo-texto");
+
+    btn.addEventListener("click", async () => {
+      const texto = campoTexto.value;
+
+      const resposta = await fetch("/analisar", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ texto })
+      });
+
+      const dados = await resposta.json();
+
+      document.getElementById("linhas").textContent = dados.total_linhas;
+      document.getElementById("palavras").textContent = dados.total_palavras;
+      document.getElementById("caracteres").textContent = dados.total_caracteres;
+      document.getElementById("mais-longa").textContent = dados.palavra_mais_longa || "-";
+
+      const lista = document.getElementById("lista-frequencia");
+      lista.innerHTML = "";
+      for (const [palavra, qtd] of Object.entries(dados.frequencia_palavras)) {
+        const li = document.createElement("li");
+        li.textContent = `${palavra}: ${qtd}`;
+        lista.appendChild(li);
+      }
+    });
+  </script>
+</body>
+</html>
