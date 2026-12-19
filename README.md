@@ -141,12 +141,12 @@ Este projeto foi desenvolvido com o auxílio do **Google Gemini Pro**, atuando c
 ```text
 analisador-texto/
 ├── public/
-│   ├── index.html
-│   └── style.css
-├── analisador.py
-├── package.json
-├── package-lock.json
-├── README.md
-├── server.js
-└── .gitignore
+│   ├── index.html       # Interface com o textarea, cards de resumo e lista de frequência
+│   └── style.css        # Estilização em tema escuro, grid dos cards e botão com linear-gradient
+├── analisador.py        # Script Python que lê via stdin, processa o texto e retorna o JSON
+├── package.json         # Configurações do projeto Node.js e dependência do Express
+├── package-lock.json    # Registro exato das versões das dependências instaladas
+├── README.md            # Documentação do projeto
+├── server.js            # Servidor Express que serve o front-end e chama o analisador.py
+└── .gitignore           # Ignora a pasta node_modules/ e arquivos locais no Git
 ```
