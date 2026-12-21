@@ -150,3 +150,9 @@ analisador-texto/
 ├── server.js            # Servidor Express que serve o front-end e chama o analisador.py
 └── .gitignore           # Ignora a pasta node_modules/ e arquivos locais no Git
 ```
+
+---
+
+<div align="center">
+  <p>Gostou? Deixa uma estrela no repositório! ⭐️</p>
+</div>
