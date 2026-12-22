@@ -27,9 +27,9 @@ No navegador, você digita ou cola qualquer texto em um `<textarea>`. O servidor
 
 A ideia do **Analisador de Texto** surgiu como um teste simples e prático para matar a curiosidade e dar os primeiros passos em **Python**.
 
-Como já tenho familiaridade com **JavaScript / Node.js**, em vez de começar com um projeto gigante ou cheio de bibliotecas externas, quis criar algo pequeno que conectasse os dois mundos: o **Express** recebe o texto do navegador e chama um script **Python** nativo para fazer a contagem de linhas, palavras, caracteres e frequência de termos.
+Eu já tenho familiaridade com **JavaScript e Node.js**, em vez de começar com um projeto gigante ou cheio de bibliotecas externas, quis criar algo pequeno que conectasse as duas linguagens de programação: o **Express** recebe o texto do navegador e chama um script em **Python** nativo para fazer a contagem de linhas, palavras, caracteres e frequência de termos no texto que o usuário colar.
 
-O objetivo nunca foi construir um sistema complexo, mas sim entender na prática a sintaxe básica do Python (strings, listas, dicionários e JSON) usando conceitos que eu já conhecia do JS.
+O objetivo não foi construir um sistema complexo, mas sim entender na prática a sintaxe básica do Python (strings, listas, dicionários e JSON) usando conceitos que eu já conhecia do JS.
 
 ---
 
